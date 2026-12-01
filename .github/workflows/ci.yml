@@ -120,7 +120,7 @@ jobs:
       # 0.20.2），而 deny.toml 的结论对版本敏感 —— 0.19 改了 advisories.unsound
       # 的默认值。deny.toml 里记的 0.20.2 与这一行是一对，改一处要改两处。
       - name: Run cargo-deny
-        uses: EmbarkStudios/cargo-deny-action@v2.1.1
+        uses: EmbarkStudios/cargo-deny-action@v2.1.5
         with:
           # --locked：不许 cargo-deny 顺手重写 Cargo.lock。本仓 lock 是
           # version = 3（MSRV 1.74 决定的），被升到 4 就会在 msrv job 上炸。
